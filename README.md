@@ -218,22 +218,25 @@ developer_status:
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
+
 ### `06` > git analytics --overview
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vrusha-mor&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vrusha-mor&show_icons=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&include_all_commits=true"/>
 
 <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vrusha-mor&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9"/>
 
-<br><br>
+<br>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=vrusha-mor&theme=github-dark&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=vrusha-mor&theme=github-dark&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
 
 </div>
 
 ---
 
+
+<!-- ==================== log activity ==================== -->
 
 ### `07` > git log --activity
 
