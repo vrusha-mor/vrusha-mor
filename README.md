@@ -99,8 +99,6 @@ me.say_hi()
 
 <i>Your Mental Wellness Companion</i>
 
-<br><br>
-
 <code>Flutter</code>
 <code>Python</code>
 <code>AI</code>
@@ -120,8 +118,6 @@ An intelligent mental wellness application featuring mood recognition, personali
 
 <i>Technology for Inclusive Living</i>
 
-<br><br>
-
 <p>
 A social-impact project focused on accessibility, inclusive assistance and improving everyday experiences through technology.
 </p>
@@ -137,8 +133,6 @@ A social-impact project focused on accessibility, inclusive assistance and impro
 <h3>03 / TrustLens AI</h3>
 
 <i>Digital Trust Engine</i>
-
-<br><br>
 
 <code>PyTorch</code>
 <code>FastAPI</code>
@@ -158,8 +152,6 @@ An AI-powered media authenticity verification system designed to detect manipula
 <h3>04 / YojanaSaathi</h3>
 
 <i>Bridging Citizens and Opportunities</i>
-
-<br><br>
 
 <code>Web Development</code>
 <code>Civic Tech</code>
