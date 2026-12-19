@@ -204,21 +204,9 @@ developer_status:
 
 ---
 
-<!-- ==================== CONTRIBUTION GRAPH ==================== -->
-
-### `07` > git log --activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vrusha-mor&bg_color=0d1117&color=39d353&line=39d353&point=ffffff&area=true&area_color=238636&hide_border=true&custom_title=Contribution%20Timeline"/>
-
-</div>
-
----
-
 <!-- ==================== CONNECT ==================== -->
 
-### `08` > connect --with-me
+### `07` > connect --with-me
 
 <div align="center">
 
