@@ -242,15 +242,12 @@ developer_status:
 
 ---
 
-<!-- ==================== CONTRIBUTION GRAPH ==================== -->
 
 ### `07` > git log --activity
 
 <div align="center">
 
-<a href="https://github.com/vrusha-mor">
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=vrusha-mor&theme=github-compact&hide_border=true&area=true&color=39d353&line=39d353&point=ffffff" alt="GitHub Contribution Activity Graph"/>
-</a>
+<img src="https://ghchart.rshah.org/39d353/vrusha-mor" width="100%" alt="GitHub Contribution Calendar"/>
 
 <br><br>
 
@@ -260,7 +257,6 @@ developer_status:
 
 </div>
 
----
 
 <!-- ==================== CONNECT ==================== -->
 
