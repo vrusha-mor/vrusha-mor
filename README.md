@@ -23,6 +23,23 @@
 
 ### `01` > whoami
 
+
+<table>
+<tr>
+<td width="25%" align="center">
+<img src="https://github.com/vrusha-mor.png" width="150" alt="Vrusha Morakhiya"/>
+</td>
+<td width="75%">
+<h2>Vrusha Morakhiya</h2>
+<b>Software Developer | Innovator | Problem Solver</b>
+<p>AI/ML • Full Stack • Mobile App Development</p>
+<p>D. J. Sanghvi College of Engineering</p>
+<img src="https://img.shields.io/badge/Status-Open_to_Collaborate-238636?style=flat-square"/>
+</td>
+</tr>
+</table>
+
+
 ```python
 class Developer:
 
@@ -236,26 +253,9 @@ developer_status:
 ---
 
 
-<!-- ==================== log activity ==================== -->
-
-### `07` > git log --activity
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/39d353/vrusha-mor" width="100%" alt="GitHub Contribution Calendar"/>
-
-<br><br>
-
-<a href="https://github.com/vrusha-mor?tab=overview">
-<img src="https://img.shields.io/badge/View_Contribution_History-238636?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
-
 <!-- ==================== CONNECT ==================== -->
 
-### `08` > connect --with-me
+### `07` > connect --with-me
 
 <div align="center">
 
