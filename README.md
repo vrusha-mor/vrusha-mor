@@ -5,7 +5,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:123524,100:238636&height=200&section=header&text=Vrusha%20Morakhiya&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Innovator%20%7C%20Problem%20Solver&descSize=16&descAlignY=58" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=%3E+Initializing+developer+profile...;%3E+Building+ideas+into+reality;%3E+Exploring+AI+and+Machine+Learning;%3E+Code.+Create.+Innovate.;%3E+Welcome+to+my+workspace!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=%3E+Initializing+developer+profile...;%3E+Building+ideas+into+reality;%3E+Exploring+AI+and+Machine+Learning;%3E+Code.+Create.+Innovate.;%3E+Welcome+to+my+workspace!" alt="Typing SVG"/>
 
 <br>
 
@@ -51,8 +51,7 @@ me = Developer()
 me.say_hi()
 ```
 
-> I enjoy transforming real-world problems into practical digital
-> solutions through technology, creativity and continuous learning.
+> I enjoy transforming real-world problems into practical digital solutions through technology, creativity and continuous learning.
 
 ---
 
@@ -96,24 +95,38 @@ me.say_hi()
 <tr>
 <td width="50%" valign="top">
 
-### MindVerse
+<h3>01 / MindVerse</h3>
 
-`AI` `Flutter` `Python` `Firebase`
+<i>Your Mental Wellness Companion</i>
 
-An intelligent mental wellness companion featuring mood recognition, personalized exercises, voice interaction, mini-games and emergency SOS support.
+<br><br>
 
-**Domain:** Mental Wellness & AI
+<code>Flutter</code>
+<code>Python</code>
+<code>AI</code>
+<code>Firebase</code>
+
+<p>
+An intelligent mental wellness application featuring mood recognition, personalized exercises, voice interaction, therapeutic mini-games and emergency SOS support.
+</p>
+
+<b>Domain:</b> Artificial Intelligence & Mental Wellness
 
 </td>
+
 <td width="50%" valign="top">
 
-### TrustLens AI
+<h3>02 / DishaCare</h3>
 
-`PyTorch` `FastAPI` `React` `OpenCV`
+<i>Technology for Inclusive Living</i>
 
-A digital trust engine designed to detect manipulated media and provide authenticity scores, confidence levels and risk analysis.
+<br><br>
 
-**Domain:** AI & Digital Security
+<p>
+A social-impact project focused on accessibility, inclusive assistance and improving everyday experiences through technology.
+</p>
+
+<b>Domain:</b> Accessibility & Social Innovation
 
 </td>
 </tr>
@@ -121,32 +134,57 @@ A digital trust engine designed to detect manipulated media and provide authenti
 <tr>
 <td width="50%" valign="top">
 
-### Aadhaar Sanket
+<h3>03 / TrustLens AI</h3>
 
-`Python` `Pandas` `Data Analytics`
+<i>Digital Trust Engine</i>
 
-A public data analytics solution identifying demographic trends, regional patterns and unusual activity through data-driven insights.
+<br><br>
 
-**Domain:** Data Intelligence
+<code>PyTorch</code>
+<code>FastAPI</code>
+<code>React</code>
+<code>OpenCV</code>
+
+<p>
+An AI-powered media authenticity verification system designed to detect manipulated content and provide authenticity scores, confidence levels and risk analysis.
+</p>
+
+<b>Domain:</b> Artificial Intelligence & Digital Security
 
 </td>
+
 <td width="50%" valign="top">
 
-### YojanaSaathi
+<h3>04 / YojanaSaathi</h3>
 
-`Web Development` `Social Impact`
+<i>Bridging Citizens and Opportunities</i>
 
-A platform designed to simplify the discovery and accessibility of government welfare schemes.
+<br><br>
 
-**Domain:** Civic Technology
+<code>Web Development</code>
+<code>Civic Tech</code>
+
+<p>
+A digital platform designed to simplify the discovery and accessibility of government welfare schemes, helping citizens identify relevant opportunities and benefits.
+</p>
+
+<b>Domain:</b> Civic Technology & Social Impact
 
 </td>
 </tr>
 </table>
 
+<div align="center">
+
+<a href="https://github.com/vrusha-mor?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
 ---
 
-<!-- ==================== EXPERIENCE ==================== -->
+<!-- ==================== ACHIEVEMENTS ==================== -->
 
 ### `04` > cat achievements.log
 
@@ -192,13 +230,33 @@ developer_status:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vrusha-mor&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vrusha-mor&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9"/>
 
 <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vrusha-mor&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9"/>
 
 <br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=vrusha-mor&theme=github-dark&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=vrusha-mor&theme=github-dark&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353"/>
+
+</div>
+
+---
+
+<!-- ==================== CONTRIBUTION GRAPH ==================== -->
+
+### `07` > git log --activity
+
+<div align="center">
+
+<a href="https://github.com/vrusha-mor">
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=vrusha-mor&theme=github-compact&hide_border=true&area=true&color=39d353&line=39d353&point=ffffff" alt="GitHub Contribution Activity Graph"/>
+</a>
+
+<br><br>
+
+<a href="https://github.com/vrusha-mor?tab=overview">
+<img src="https://img.shields.io/badge/View_Contribution_History-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
@@ -206,7 +264,7 @@ developer_status:
 
 <!-- ==================== CONNECT ==================== -->
 
-### `07` > connect --with-me
+### `08` > connect --with-me
 
 <div align="center">
 
@@ -214,8 +272,8 @@ developer_status:
 <img src="https://img.shields.io/badge/GitHub-vrusha--mor-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<!-- Add your LinkedIn URL here -->
-<!-- Add your email address here -->
+<!-- Add LinkedIn URL here -->
+<!-- Add Email address here -->
 
 <br><br>
 
@@ -233,6 +291,8 @@ developer_status:
 > echo "Great things begin with a single line of code."
 
 > session completed successfully.
+
+> exit_
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:123524,100:238636&height=120&section=footer" width="100%"/>
