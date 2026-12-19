@@ -218,14 +218,13 @@ developer_status:
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
-
 ### `06` > git analytics --overview
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vrusha-mor&show_icons=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&include_all_commits=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=vrusha-mor&show_icons=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&include_all_commits=true"/>
 
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vrusha-mor&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vrusha-mor&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9"/>
 
 <br>
 
@@ -234,6 +233,7 @@ developer_status:
 </div>
 
 ---
+
 
 
 <!-- ==================== log activity ==================== -->
